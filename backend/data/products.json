@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p-aurora-headphones",
+    "name": "Aurora Wireless Headphones",
+    "description": "Over-ear wireless headphones with active noise cancellation and a 30-hour battery.",
+    "price": 149.99,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "availability": "In Stock"
+  },
+  {
+    "id": "p-pulse-watch",
+    "name": "Pulse Fitness Watch",
+    "description": "A lightweight fitness watch with heart-rate tracking, sleep monitoring, and GPS.",
+    "price": 119.0,
+    "category": "Wearables",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "availability": "In Stock"
+  },
+  {
+    "id": "p-nova-laptop",
+    "name": "Nova 14-inch Laptop",
+    "description": "A slim 14-inch laptop for everyday work, streaming, and study.",
+    "price": 899.0,
+    "category": "Computers",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+    "availability": "In Stock"
+  },
+  {
+    "id": "p-echo-speaker",
+    "name": "Echo Portable Speaker",
+    "description": "A compact Bluetooth speaker with water resistance and 12-hour playback.",
+    "price": 79.99,
+    "category": "Audio",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "availability": "Low Stock"
+  },
+  {
+    "id": "p-focus-keyboard",
+    "name": "Focus Mechanical Keyboard",
+    "description": "A full-size mechanical keyboard with backlighting and programmable keys.",
+    "price": 89.5,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+    "availability": "In Stock"
+  },
+  {
+    "id": "p-pixel-tablet",
+    "name": "Pixel Learning Tablet",
+    "description": "A 10-inch tablet with a bright display for reading, video calls, and creative apps.",
+    "price": 249.0,
+    "category": "Computers",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80",
+    "availability": "In Stock"
+  },
+  {
+    "id": "p-trail-camera",
+    "name": "Trail Compact Camera",
+    "description": "A compact travel camera with optical stabilization and 4K video recording.",
+    "price": 429.0,
+    "category": "Cameras",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "availability": "Out of Stock"
+  },
+  {
+    "id": "p-summit-backpack",
+    "name": "Summit Tech Backpack",
+    "description": "A weather-resistant backpack with a padded laptop compartment and USB pass-through.",
+    "price": 69.0,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+    "availability": "In Stock"
+  }
+]

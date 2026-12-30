@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Shop</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="brand" id="home-button" type="button">Nova Shop</button>
+      <nav class="nav-actions">
+        <button id="cart-button" class="cart-button" type="button">Cart <span id="cart-count">0</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Curated everyday technology</p>
+          <h1>Products that make life simpler.</h1>
+          <p>Browse a focused collection and ask our shopping assistant for help.</p>
+        </div>
+      </section>
+
+      <section class="catalog-controls" aria-label="Product controls">
+        <label>
+          <span>Search</span>
+          <input id="search-input" type="search" placeholder="Search products" />
+        </label>
+        <label>
+          <span>Category</span>
+          <select id="category-filter">
+            <option value="">All categories</option>
+          </select>
+        </label>
+      </section>
+
+      <section>
+        <h2>Featured products</h2>
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+      <div class="panel-header">
+        <h2>Your cart</h2>
+        <button id="close-cart" type="button" aria-label="Close cart">Close</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <strong>Total: <span id="cart-total">$0.00</span></strong>
+      </div>
+    </aside>
+    <div id="panel-backdrop" class="panel-backdrop" hidden></div>
+
+    <button id="chat-toggle" class="chat-toggle" type="button" aria-label="Open shopping assistant">AI</button>
+    <section id="chat-window" class="chat-window" aria-label="Shopping assistant" hidden>
+      <header class="chat-header">
+        <div>
+          <strong>Shopping Assistant</strong>
+          <span>Catalogue help</span>
+        </div>
+        <button id="chat-close" type="button" aria-label="Close chat">Close</button>
+      </header>
+      <div id="chat-messages" class="chat-messages" aria-live="polite">
+        <div class="chat-message assistant">Hello! Tell me what you are looking for.</div>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <input id="chat-input" type="text" maxlength="2000" placeholder="Ask about a product..." autocomplete="off" />
+        <button id="chat-send" type="submit">Send</button>
+      </form>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
